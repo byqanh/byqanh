@@ -26,7 +26,13 @@
       </a>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=python,ts,nodejs,react,powershell,git,github,vscode,blender,ps,pr,ae&amp;perline=6" width="228" alt="Python, TypeScript, Node.js, React, PowerShell, Git, GitHub, VS Code, Blender, Photoshop, Premiere Pro, After Effects">
+      <img src="https://skillicons.dev/icons?i=ps,py,js,git,github,vscode&amp;perline=6" width="228" alt="Photoshop, Python, JavaScript, Git, GitHub, VS Code">
+      <br>
+      <img src="https://img.shields.io/badge/3ds%20Max-0696D7?style=flat&amp;logo=autodesk&amp;logoColor=white" alt="3ds Max">
+      <img src="https://img.shields.io/badge/V--Ray-2B2B2B?style=flat" alt="V-Ray">
+      <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat&amp;logo=ffmpeg&amp;logoColor=white" alt="FFmpeg">
+      <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat&amp;logo=claude&amp;logoColor=white" alt="Claude Code">
+      <img src="https://img.shields.io/badge/Google%20Veo-4285F4?style=flat&amp;logo=googlegemini&amp;logoColor=white" alt="Google Veo">
       <br>
       <a href="https://github.com/byqanh?tab=repositories">
         <picture>
