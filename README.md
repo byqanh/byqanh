@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mail.google.com/mail/?view=cm&to=byqanh.always@gmail.com"><img src="https://img.shields.io/badge/Email-byqanh.always%40gmail.com-2A9D8F?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://mail.google.com/mail/?view=cm&to=byqanh.onward@gmail.com"><img src="https://img.shields.io/badge/Email-contact-2A9D8F?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://byqanh.github.io"><img src="https://img.shields.io/badge/Portfolio-view-E9C46A?style=flat&logo=githubpages&logoColor=black" alt="Portfolio"></a>
   <a href="https://www.upwork.com/freelancers/~01e919b5f4b712004f"><img src="https://img.shields.io/badge/Upwork-hire%20me-14A800?style=flat&logo=upwork&logoColor=white" alt="Upwork"></a>
 </p>
